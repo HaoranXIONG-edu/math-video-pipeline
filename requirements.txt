@@ -1,0 +1,6 @@
+mlx-audio==0.6.1
+soundfile==0.14.0
+numpy==2.5.4
+Pillow==12.3.0
+PyMuPDF==1.28.2
+cn2an==0.5.24

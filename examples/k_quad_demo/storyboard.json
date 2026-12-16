@@ -1,0 +1,371 @@
+{
+  "version": 1,
+  "title": "新定义：k倍四边形",
+  "ending_fade_seconds": 0.65,
+  "parts": [
+    {
+      "id": "1a",
+      "chapter_id": 0,
+      "chapter_title": "第1问① · 定义与中点",
+      "chapter_short": "第1问①",
+      "stem": "（1）①如图1，在平行四边形ABCD中，对角线AC与BD交于点O，点E为OB中点．若四边形AECD为k倍四边形，则k的值为____；",
+      "geometry": "fig1.geom.json",
+      "beats": [
+        {
+          "key": "p1a_1",
+          "stage": "understand",
+          "ws_title": "第1问① · 审题与条件提取",
+          "say": "同学们好，我们来看新定义“k倍四边形”。一条对角线被另一条平分，另一条被交点分成的较长段与较短段之比就是k，注意k大于等于1。再看第1问第1小题：平行四边形ABCD中，对角线AC、BD交于点O，点E为OB中点，求四边形AECD的k值。",
+          "pause_before": 0.3,
+          "pause_after": 0.45,
+          "stem_highlights": [
+            {"quote": "平行四边形ABCD", "color": "green", "start_phrase": "平行四边形", "end_phrase": "交于点O"},
+            {"quote": "点E为OB中点", "color": "green", "start_phrase": "点E为OB中点", "end_phrase": "中点"},
+            {"quote": "四边形AECD为k倍四边形", "color": "gold", "start_phrase": "求四边形", "end_phrase": "k值"}
+          ],
+          "trace_segments": [
+            {"a": "A", "b": "C", "color": "green", "start_phrase": "对角线AC", "end_phrase": "交于点O"},
+            {"a": "B", "b": "D", "color": "purple", "start_phrase": "点E为OB中点", "end_phrase": "k值"}
+          ],
+          "pulse_elements": [
+            {"kind": "pt", "point": "E", "color": "gold", "start_phrase": "点E为OB中点", "end_phrase": "k值"}
+          ],
+          "lines": [
+            {"id": "a0_1", "kind": "cue", "text": "定义：一条对角线被平分，另一条两段之比 k≥1（长比短）", "start_phrase": "一条对角线", "end_phrase": "大于等于1"},
+            {"id": "a0_2", "kind": "note", "text": "→ 提取：▱ABCD对角线互相平分；E为OB中点 → 找AECD对角线比", "start_phrase": "平行四边形ABCD", "end_phrase": "k值"}
+          ]
+        },
+        {
+          "key": "p1a_2",
+          "stage": "execute",
+          "ws_title": "第1问① · 推演过程",
+          "say": "由平行四边形对角线互相平分，得AO等于CO，BO等于DO。又因为E是OB中点，所以EO等于二分之一BO，也就等于二分之一DO。因此DO比EO等于2，所以k等于2。",
+          "pause_before": 0.0,
+          "pause_after": 0.55,
+          "trace_segments": [
+            {"a": "E", "b": "O", "color": "green", "start_phrase": "EO等于", "end_phrase": "DO"},
+            {"a": "D", "b": "O", "color": "blue", "start_phrase": "DO比EO", "end_phrase": "等于2"}
+          ],
+          "highlight_polys": [
+            {"points": ["A", "E", "C", "D"], "color": "blue", "start_phrase": "DO比EO"}
+          ],
+          "pulse_elements": [
+            {"kind": "seg", "a": "D", "b": "O", "color": "blue", "start_phrase": "DO比EO", "end_phrase": "等于2"}
+          ],
+          "lines": [
+            {"id": "a1", "kind": "step", "text": "解：∵四边形ABCD是平行四边形，", "start_phrase": "由平行四边形", "end_phrase": "互相平分"},
+            {"id": "a2", "kind": "step", "text": "∴AO=CO，BO=DO。", "start_phrase": "AO等于CO", "end_phrase": "BO等于DO"},
+            {"id": "a3", "kind": "step", "text": "∵E是OB的中点，", "start_phrase": "E是OB中点", "end_phrase": "中点"},
+            {"id": "a4", "kind": "step", "text": "∴EO = 1/2 BO = 1/2 DO。", "start_phrase": "EO等于", "end_phrase": "DO"},
+            {"id": "a5", "kind": "result", "text": "∴k = DO/EO = 2。", "start_phrase": "DO比EO", "end_phrase": "等于2", "double_underline": true}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1b",
+      "chapter_id": 1,
+      "chapter_title": "第1问② · 面积比转化",
+      "chapter_short": "第1问②",
+      "stem": "（1）②如图2，在k倍四边形ABCD中，若对角线AC被BD平分，则S_{△ACD}/S_{△ACB} = ____；（用含k的代数式表示）",
+      "geometry": "fig2_video.geom.json",
+      "beats": [
+        {
+          "key": "p1b_1",
+          "stage": "plan",
+          "ws_title": "第1问② · 破题思路与条件联想",
+          "say": "第2小题，AC被BD平分，要求两个三角形的面积比。先观察图形：它们共用底边AC，面积比可以转化为底边上的高之比。为了把高之比和已知的DO比BO联系起来，我们分别过B、D作AC的垂线，垂足为E、F。",
+          "pause_before": 0.1,
+          "pause_after": 0.45,
+          "stem_highlights": [
+            {"quote": "对角线AC被BD平分", "color": "green", "start_phrase": "AC被BD平分", "end_phrase": "平分"},
+            {"quote": "S_{△ACD}/S_{△ACB}", "color": "gold", "start_phrase": "面积比", "end_phrase": "高之比"}
+          ],
+          "trace_segments": [
+            {"a": "A", "b": "C", "color": "green", "start_phrase": "共用底边AC", "end_phrase": "高之比"}
+          ],
+          "geom_layers": [
+            {"layer": "aux_perp", "start_phrase": "分别过B", "end_phrase": "垂足为E"}
+          ],
+          "pulse_elements": [
+            {"kind": "right", "v": "E", "a": "B", "b": "A", "color": "blue", "start_phrase": "分别过B", "end_phrase": "垂足为E"},
+            {"kind": "right", "v": "F", "a": "D", "b": "C", "color": "blue", "start_phrase": "分别过B", "end_phrase": "垂足为E"}
+          ],
+          "lines": [
+            {"id": "b0_1", "kind": "cue", "text": "思路：同底AC → 面积比转为高之比DF/BE", "start_phrase": "共用底边AC", "end_phrase": "高之比"},
+            {"id": "b0_2", "kind": "note", "text": "→ 联想：作高BE、DF，把高之比与已知比例 DO/BO 联系起来", "start_phrase": "为了把高之比", "end_phrase": "联系起来"}
+          ]
+        },
+        {
+          "key": "p1b_2",
+          "stage": "execute",
+          "ws_title": "第1问② · 推演过程",
+          "say": "由图上对顶角角1等于角2，以及直角∠BEO等于∠DFO，可得三角形BOE相似于三角形DOF，于是DF比BE等于DO比BO等于k。因此面积比也等于k。注意这里作双垂线造相似的经验，第3问还会用到。",
+          "pause_before": 0.0,
+          "pause_after": 0.55,
+          "geom_layers": [
+            {"layer": "aux_ang", "start_phrase": "对顶角", "end_phrase": "角2"}
+          ],
+          "highlight_polys": [
+            {"points": ["B", "O", "E"], "color": "blue", "start_phrase": "三角形BOE"},
+            {"points": ["D", "O", "F"], "color": "green", "start_phrase": "三角形DOF"}
+          ],
+          "pulse_elements": [
+            {"kind": "arc", "v": "O", "a": "E", "b": "B", "radius_pt": 7.5, "color": "gold", "start_phrase": "角1", "end_phrase": "角2"},
+            {"kind": "arc", "v": "O", "a": "F", "b": "D", "radius_pt": 7.5, "color": "gold", "start_phrase": "角1", "end_phrase": "角2"},
+            {"kind": "seg", "a": "D", "b": "F", "color": "blue", "start_phrase": "DF比BE", "end_phrase": "等于k"},
+            {"kind": "seg", "a": "B", "b": "E", "color": "green", "start_phrase": "DF比BE", "end_phrase": "等于k"}
+          ],
+          "lines": [
+            {"id": "b1", "kind": "step", "text": "解：过B，D分别作AC的垂线，垂足为E，F。", "start_phrase": "由图上", "end_phrase": "角2"},
+            {"id": "b2", "kind": "step", "text": "∵∠1=∠2，∠BEO=∠DFO=90°，", "start_phrase": "角1等于角2", "end_phrase": "DFO"},
+            {"id": "b3", "kind": "step", "text": "∴△BOE∽△DOF，∴ DF/BE = DO/BO = k。", "start_phrase": "三角形BOE", "end_phrase": "等于k"},
+            {"id": "b4", "kind": "result", "text": "∴ S_{△ACD}/S_{△ACB} = (1/2 AC×DF)/(1/2 AC×BE) = k。", "start_phrase": "面积比", "end_phrase": "等于k", "double_underline": true},
+            {"id": "b5", "kind": "note", "text": "→ 经验沉淀：中点交点 + 线段比 → 过另两点作垂线造“8字相似”", "start_phrase": "注意这里", "end_phrase": "用到"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "chapter_id": 2,
+      "chapter_title": "第2问 · 作平行线求k",
+      "chapter_short": "第2问",
+      "stem": "（2）如图3，四边形ABCD为k倍四边形，其对角线BD平分对角线AC，且满足∠BDC=2∠ABD，BD=4CD，求k的值；",
+      "geometry": "fig3_tall.geom.json",
+      "beats": [
+        {
+          "key": "p2_1",
+          "stage": "plan",
+          "ws_title": "第2问 · 破题思路与条件联想",
+          "say": "第2问，BD平分AC，设交点为P，图上∠4等于二倍的∠2，BD等于4CD，求k。先看卡点：CD与BD上的BP、PD不在同一直线上，比值用不上。注意到P是AC中点，提示我们构造关于P对称的线段；而平行线能把∠4搬到BD这一侧，因此过A作AG平行于CD交BD于G。",
+          "pause_before": 0.1,
+          "pause_after": 0.45,
+          "stem_highlights": [
+            {"quote": "BD平分对角线AC", "color": "green", "start_phrase": "BD平分AC", "end_phrase": "交点为P"},
+            {"quote": "∠BDC=2∠ABD，BD=4CD", "color": "gold", "start_phrase": "∠4", "end_phrase": "用不上"}
+          ],
+          "geom_layers": [
+            {"layer": "aux_par", "start_phrase": "过A作AG", "end_phrase": "交BD于G"}
+          ],
+          "pulse_elements": [
+            {"kind": "arc", "v": "D", "a": "B", "b": "C", "radius_pt": 8.5, "color": "gold", "start_phrase": "∠4", "end_phrase": "∠2"},
+            {"kind": "arc", "v": "B", "a": "A", "b": "D", "radius_pt": 11.0, "color": "blue", "start_phrase": "∠4", "end_phrase": "∠2"},
+            {"kind": "pt", "point": "P", "color": "green", "start_phrase": "P是AC中点", "end_phrase": "对称的线段"}
+          ],
+          "lines": [
+            {"id": "c0_1", "kind": "cue", "text": "卡点：BD=4CD，但CD与BP、PD不共线，比值无法直接计算", "start_phrase": "先看卡点", "end_phrase": "用不上"},
+            {"id": "c0_2", "kind": "note", "text": "→ 方向：借中点P作平行线AG∥CD交BD于G，把CD与∠4同时转移到BD一侧", "start_phrase": "P是AC中点", "end_phrase": "交BD于G"}
+          ]
+        },
+        {
+          "key": "p2_2",
+          "stage": "execute",
+          "ws_title": "第2问 · 推演过程",
+          "say": "由AG平行于CD，得内错角∠3等于∠4等于二倍的∠2。结合外角∠1加∠2等于∠3，得∠1等于∠2，于是AG等于BG。接着看三角形APG和三角形CPD：由平行得内错角∠GAP等于∠DCP，加上对顶角∠APG等于∠CPD、AP等于PC，用角角边证得三角形APG全等于三角形CPD，从而AG等于CD，GP等于DP。",
+          "pause_before": 0.0,
+          "pause_after": 0.45,
+          "geom_layers": [
+            {"layer": "aux_ang", "start_phrase": "∠3等于", "end_phrase": "∠2"}
+          ],
+          "highlight_polys": [
+            {"points": ["A", "P", "G"], "color": "blue", "start_phrase": "三角形APG"},
+            {"points": ["C", "P", "D"], "color": "green", "start_phrase": "三角形CPD"}
+          ],
+          "pulse_elements": [
+            {"kind": "arc", "v": "G", "a": "A", "b": "D", "radius_pt": 7.5, "color": "gold", "start_phrase": "∠3等于", "end_phrase": "∠2"},
+            {"kind": "arc", "v": "A", "a": "B", "b": "G", "radius_pt": 7.0, "color": "blue", "start_phrase": "∠1等于∠2", "end_phrase": "AG等于BG"},
+            {"kind": "seg", "a": "A", "b": "G", "color": "blue", "start_phrase": "AG等于CD", "end_phrase": "GP等于DP"},
+            {"kind": "seg", "a": "C", "b": "D", "color": "green", "start_phrase": "AG等于CD", "end_phrase": "GP等于DP"}
+          ],
+          "lines": [
+            {"id": "c1", "kind": "step", "text": "解：过A作AG∥CD交BD于G，则∠3=∠4=2∠2。", "start_phrase": "由AG平行", "end_phrase": "二倍的∠2"},
+            {"id": "c2", "kind": "step", "text": "又∠1+∠2=∠3，∴∠1=∠2，∴AG=BG。", "start_phrase": "∠1等于∠2", "end_phrase": "AG等于BG"},
+            {"id": "c2_n", "kind": "note", "text": "→ 关键转化：二倍角 + 平行 → 等腰△ABG，成功把AG与BG绑在一起", "start_phrase": "∠1等于∠2", "end_phrase": "AG等于BG"},
+            {"id": "c3", "kind": "step", "text": "在△APG和△CPD中，∠GAP=∠DCP，∠APG=∠CPD，AP=PC，", "start_phrase": "三角形APG和", "end_phrase": "AP等于PC"},
+            {"id": "c4", "kind": "step", "text": "∴△APG≌△CPD（AAS），∴AG=CD，GP=DP。", "start_phrase": "全等于三角形CPD", "end_phrase": "GP等于DP"}
+          ]
+        },
+        {
+          "key": "p2_3",
+          "stage": "execute",
+          "ws_title": "第2问 · 推演过程",
+          "say": "现在所有线段都落到BD上了。设CD等于a，则BG等于a，GD等于4a减a等于3a，由GP等于DP得它们都等于二分之三a，BP等于a加二分之三a等于二分之五a，所以k等于BP比PD等于三分之五。",
+          "pause_before": 0.0,
+          "pause_after": 0.55,
+          "trace_segments": [
+            {"a": "B", "b": "P", "color": "blue", "start_phrase": "BP等于", "end_phrase": "二分之五a"},
+            {"a": "P", "b": "D", "color": "green", "start_phrase": "BP比PD", "end_phrase": "三分之五"}
+          ],
+          "segment_labels": [
+            {"a": "C", "b": "D", "text": "a", "color": "blue", "side": 1, "start_phrase": "设CD等于a", "end_phrase": "BG等于a"},
+            {"a": "B", "b": "G", "text": "a", "color": "blue", "side": -1, "start_phrase": "BG等于a", "end_phrase": "3a"},
+            {"a": "G", "b": "P", "text": "3/2 a", "color": "blue", "side": -1, "start_phrase": "二分之三a", "end_phrase": "二分之五a"},
+            {"a": "P", "b": "D", "text": "3/2 a", "color": "green", "side": -1, "start_phrase": "二分之三a", "end_phrase": "三分之五"}
+          ],
+          "lines": [
+            {"id": "c5", "kind": "step", "text": "设CD=a，则BG=a，GD=4a−a=3a，", "start_phrase": "设CD等于a", "end_phrase": "3a"},
+            {"id": "c6", "kind": "step", "text": "∴GP=PD = 3/2 a，BP = a + 3/2 a = 5/2 a。", "start_phrase": "二分之三a", "end_phrase": "二分之五a"},
+            {"id": "c7", "kind": "result", "text": "∴k = BP/PD = 5/3。", "start_phrase": "k等于", "end_phrase": "三分之五", "double_underline": true}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "chapter_id": 3,
+      "chapter_title": "第3问 · 分类讨论",
+      "chapter_short": "第3问",
+      "stem": "（3）如图4，已知定点A，B，且AB⊥BM，点C为射线BM上一动点，D为平面内一点．若BD平分AC，∠BAC=∠DAC，四边形ABCD是“2倍四边形”，求tan∠ACD的值．",
+      "geometry": "fig4a_video.geom.json",
+      "beats": [
+        {
+          "key": "p3_1",
+          "stage": "plan",
+          "ws_title": "第3问 · 审题与破题联想",
+          "say": "第3问是压轴分类讨论。先审题标出关键条件：AB垂直BM说明∠ABC是直角；BD平分AC，且ABCD是2倍四边形，因为没定BE和DE谁更长，所以BE比DE可以是2比1，也可以是1比2，必须分两类。再看∠1等于∠2，AC平分∠BAD。迁移第1问②经验，我们分别过B、D作AC的垂线，垂足为H、G。",
+          "pause_before": 0.1,
+          "pause_after": 0.45,
+          "stem_highlights": [
+            {"quote": "AB⊥BM", "color": "green", "start_phrase": "AB垂直BM", "end_phrase": "直角"},
+            {"quote": "BD平分AC", "color": "green", "start_phrase": "BD平分AC", "end_phrase": "1比2"},
+            {"quote": "∠BAC=∠DAC", "color": "gold", "start_phrase": "∠1等于∠2", "end_phrase": "垂足为H"}
+          ],
+          "geom_layers": [
+            {"layer": "aux_perp", "start_phrase": "分别过B", "end_phrase": "垂足为H"}
+          ],
+          "pulse_elements": [
+            {"kind": "right", "v": "B", "a": "A", "b": "M", "color": "green", "start_phrase": "AB垂直BM", "end_phrase": "直角"},
+            {"kind": "arc", "v": "A", "a": "B", "b": "C", "radius_pt": 9.5, "color": "gold", "start_phrase": "∠1等于∠2", "end_phrase": "∠BAD"},
+            {"kind": "arc", "v": "A", "a": "C", "b": "D", "radius_pt": 11.5, "color": "gold", "start_phrase": "∠1等于∠2", "end_phrase": "∠BAD"}
+          ],
+          "lines": [
+            {"id": "d0_1", "kind": "cue", "text": "分类依据：k=2 未定BE与DE大小 → BE/DE=2 或 BE/DE=1/2", "start_phrase": "没定BE", "end_phrase": "分两类"},
+            {"id": "d0_2", "kind": "note", "text": "→ 联想：∠1=∠2（角平分线）+ 中点E → 迁移第1问②作BH⊥AC，DG⊥AC", "start_phrase": "∠1等于∠2", "end_phrase": "垂足为H"}
+          ]
+        },
+        {
+          "key": "p3_2a",
+          "stage": "execute",
+          "new_page": true,
+          "ws_title": "第3问 · 情形①（BE/DE = 2）",
+          "say": "先看第一种情况，当BE比DE等于2时，设BE等于2，DE等于1。因为AB垂直BM，所以∠ABC等于90度，又E是AC中点，由直角三角形斜边中线性质得AE等于EC等于BE等于2。",
+          "pause_before": 0.0,
+          "pause_after": 0.35,
+          "segment_labels": [
+            {"a": "B", "b": "E", "text": "2", "color": "blue", "side": 1, "start_phrase": "BE等于2", "end_phrase": "DE等于1"},
+            {"a": "D", "b": "E", "text": "1", "color": "green", "side": 1, "start_phrase": "DE等于1", "end_phrase": "90度"},
+            {"a": "A", "b": "E", "text": "2", "color": "gold", "side": -1.3, "start_phrase": "AE等于EC", "end_phrase": "等于2"},
+            {"a": "E", "b": "C", "text": "2", "color": "gold", "side": 1.3, "start_phrase": "AE等于EC", "end_phrase": "等于2"}
+          ],
+          "pulse_elements": [
+            {"kind": "right", "v": "B", "a": "A", "b": "M", "color": "green", "start_phrase": "AB垂直BM", "end_phrase": "90度"},
+            {"kind": "seg", "a": "A", "b": "E", "color": "gold", "start_phrase": "AE等于EC", "end_phrase": "等于2"},
+            {"kind": "seg", "a": "E", "b": "C", "color": "gold", "start_phrase": "AE等于EC", "end_phrase": "等于2"}
+          ],
+          "lines": [
+            {"id": "d1", "kind": "step", "text": "①当 BE/DE = 2 时，设BE=2，DE=1。", "start_phrase": "第一种情况", "end_phrase": "DE等于1"},
+            {"id": "d1_b", "kind": "step", "text": "∵AB⊥BM，∴∠ABC=90°，又E是AC中点，∴AE=EC=BE=2。", "start_phrase": "AB垂直BM", "end_phrase": "等于2"}
+          ]
+        },
+        {
+          "key": "p3_2b",
+          "stage": "execute",
+          "ws_title": "第3问 · 情形①（BE/DE = 2）",
+          "say": "接着看双相似：由对顶角∠3等于∠4和直角，得三角形DGE相似于三角形BHE，对应边成比例，BH比GD等于EH比EG等于BE比DE等于2，于是设EG等于m，则EH等于二倍的m。又由∠1等于∠2和直角，得三角形ABH相似于三角形ADG，所以AH比AG等于2，即AH等于2AG。图中H在E下方、G在E上方，因此2加二倍的m等于2倍的2减m，解得m等于二分之一，CG等于二分之五，GD等于二分之根号三，tan∠ACD等于五分之根号三。",
+          "pause_before": 0.0,
+          "pause_after": 0.45,
+          "geom_layers": [
+            {"layer": "aux_ang", "start_phrase": "对顶角", "end_phrase": "∠4"}
+          ],
+          "highlight_polys": [
+            {"points": ["D", "G", "C"], "color": "green", "start_phrase": "tan∠ACD"}
+          ],
+          "segment_labels": [
+            {"a": "E", "b": "H", "text": "2m", "color": "blue", "side": -1.3, "start_phrase": "EH等于", "end_phrase": "AH等于2AG"},
+            {"a": "E", "b": "G", "text": "m", "color": "blue", "side": -1.3, "start_phrase": "EG等于m", "end_phrase": "AH等于2AG"}
+          ],
+          "pulse_elements": [
+            {"kind": "arc", "v": "E", "a": "B", "b": "H", "radius_pt": 7.0, "color": "gold", "start_phrase": "∠3等于∠4", "end_phrase": "直角"},
+            {"kind": "arc", "v": "E", "a": "D", "b": "G", "radius_pt": 7.0, "color": "gold", "start_phrase": "∠3等于∠4", "end_phrase": "直角"},
+            {"kind": "seg", "a": "A", "b": "H", "color": "blue", "start_phrase": "AH等于2AG", "end_phrase": "G在E上方"},
+            {"kind": "seg", "a": "A", "b": "G", "color": "green", "start_phrase": "AH等于2AG", "end_phrase": "G在E上方"}
+          ],
+          "lines": [
+            {"id": "d2", "kind": "step", "text": "由△DGE∽△BHE（∠3=∠4），得 BH/GD = EH/EG = 2，设EG=m，EH=2m。", "start_phrase": "三角形DGE", "end_phrase": "二倍的m"},
+            {"id": "d2_b", "kind": "step", "text": "由△ABH∽△ADG（∠1=∠2），得 AH/AG = BH/GD = 2，∴AH=2AG。", "start_phrase": "三角形ABH", "end_phrase": "AH等于2AG"},
+            {"id": "d2_n", "kind": "note", "text": "→ 位置关系：H在E下、G在E上，故AH=2+2m，AG=2−m", "start_phrase": "H在E下方", "end_phrase": "2减m"},
+            {"id": "d3", "kind": "step", "text": "即 2+2m = 2(2−m)，解得 m = 1/2 ，CG = 5/2 ，GD = √3/2 ，", "start_phrase": "2加二倍的m", "end_phrase": "根号三"},
+            {"id": "d4", "kind": "result", "text": "∴tan∠ACD = GD/CG = √3/5。", "start_phrase": "tan∠ACD", "end_phrase": "五分之根号三"}
+          ]
+        },
+        {
+          "key": "p3_3",
+          "stage": "execute",
+          "new_page": true,
+          "geometry": "fig4b_video.geom.json",
+          "ws_title": "第3问 · 情形②（BE/DE = 1/2）",
+          "say": "再看第二种情况，当BE比DE等于二分之一时，设BE等于1，DE等于2，同样由斜边中线得AE等于EC等于1。此时三角形DGE相似于三角形BHE的相似比变为二分之一，设EH等于m，则EG等于二倍的m；三角形ABH相似于三角形ADG得AH比AG等于二分之一，即2AH等于AG。注意右图垂足位置：此时H在E左上方、G在E右下方，与第一种情形正好相反，所以AH等于1减m，AG等于1加二倍的m。列方程2倍的1减m等于1加二倍的m，解得m等于四分之一，CG等于二分之一，GD等于二分之根号十五，正切值等于根号十五。",
+          "pause_before": 0.0,
+          "pause_after": 0.5,
+          "geom_layers": [
+            {"layer": "aux_perp", "start_phrase": "第二种情况", "end_phrase": "等于1"},
+            {"layer": "aux_ang", "start_phrase": "相似比变为", "end_phrase": "2AH等于AG"}
+          ],
+          "highlight_polys": [
+            {"points": ["D", "G", "C"], "color": "green", "start_phrase": "正切值"}
+          ],
+          "segment_labels": [
+            {"a": "E", "b": "H", "text": "m", "color": "blue", "side": -1.45, "start_phrase": "EH等于m", "end_phrase": "1加二倍的m"},
+            {"a": "E", "b": "G", "text": "2m", "color": "blue", "side": -1.45, "start_phrase": "EG等于二倍的m", "end_phrase": "1加二倍的m"}
+          ],
+          "pulse_elements": [
+            {"kind": "pt", "point": "H", "color": "blue", "start_phrase": "H在E左上方", "end_phrase": "正好相反"},
+            {"kind": "pt", "point": "G", "color": "green", "start_phrase": "G在E右下方", "end_phrase": "正好相反"}
+          ],
+          "lines": [
+            {"id": "d5", "kind": "step", "text": "②当 BE/DE = 1/2 时，设BE=1，DE=2，则AE=EC=1。", "start_phrase": "第二种情况", "end_phrase": "等于1"},
+            {"id": "d5_b", "kind": "step", "text": "由△DGE∽△BHE得EH=m，EG=2m；由△ABH∽△ADG得2AH=AG。", "start_phrase": "相似比变为", "end_phrase": "2AH等于AG"},
+            {"id": "d5_n", "kind": "note", "text": "→ 关键对比：H、G相对E位置互换（与①相反），故AH=1−m，AG=1+2m", "start_phrase": "垂足位置", "end_phrase": "1加二倍的m"},
+            {"id": "d6", "kind": "step", "text": "∴2(1−m) = 1+2m，解得 m = 1/4 ，CG = 1/2 ，GD = √15/2 ，", "start_phrase": "列方程", "end_phrase": "根号十五"},
+            {"id": "d7", "kind": "result", "text": "∴tan∠ACD = √15。综上：√3/5 或 √15。", "start_phrase": "正切值", "end_phrase": "根号十五", "double_underline": true}
+          ]
+        },
+        {
+          "key": "p3_4a",
+          "stage": "review",
+          "new_page": true,
+          "geometry": "fig3_tall.geom.json",
+          "ws_title": "全题通法复盘 · 可迁移经验",
+          "say": "最后我们做一下通法复盘。看通法一：遇到对角线“一平分、一定比”，要么像第1问那样转化为共底三角形的高之比，要么像第2问那样借中点作平行线，构造全等把线段搬到同一条直线上。",
+          "pause_before": 0.1,
+          "pause_after": 0.45,
+          "geom_layers": [
+            {"layer": "aux_par", "start_phrase": "借中点", "end_phrase": "直线上"}
+          ],
+          "lines": [
+            {"id": "r1_t", "kind": "review_title", "text": "通法一：一平分一定比 → 高之比 / 平行搬移", "start_phrase": "看通法一", "end_phrase": "一平分"},
+            {"id": "r1_b", "kind": "review_body", "text": "共底面积比直接转为高之比（第1问②）；线段不共线时，借中点作平行线造“8字全等”集中线段（第2问）。", "start_phrase": "要么像第1问", "end_phrase": "直线上"}
+          ]
+        },
+        {
+          "key": "p3_4b",
+          "stage": "review",
+          "geometry": "fig4a_video.geom.json",
+          "ws_title": "全题通法复盘 · 可迁移经验",
+          "say": "再看通法二：遇到角平分线加中点，直接迁移双垂线经验，构造对顶相似与角平分线相似列方程。另外动点分类时要排除不满足角平分线位置的一侧，并核对垂足在分点哪一侧。好，这道题就讲到这里，我们下题再见。",
+          "pause_before": 0.1,
+          "pause_after": 3.0,
+          "geom_layers": [
+            {"layer": "aux_perp", "start_phrase": "直接迁移", "end_phrase": "列方程"},
+            {"layer": "aux_ang", "start_phrase": "对顶相似", "end_phrase": "列方程"}
+          ],
+          "lines": [
+            {"id": "r2_t", "kind": "review_title", "text": "通法二：角平分线 + 中点 → 双垂线双相似列方程", "start_phrase": "再看通法二", "end_phrase": "加中点"},
+            {"id": "r2_b", "kind": "review_body", "text": "迁移双垂线构“对顶相似 + 角平分线相似”；动点分类排除异侧无效构型，务必核对垂足相对位置（如H、G互换）。", "start_phrase": "直接迁移", "end_phrase": "哪一侧"}
+          ]
+        }
+      ]
+    }
+  ]
+}

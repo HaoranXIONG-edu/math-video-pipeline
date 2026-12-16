@@ -1,0 +1,156 @@
+{
+  "width_cm": 4.8,
+  "height_cm": 3.6,
+  "points": {
+    "A": [
+      0.0,
+      3.4641
+    ],
+    "B": [
+      0.0,
+      0.0
+    ],
+    "C": [
+      2.0,
+      0.0
+    ],
+    "D": [
+      1.5,
+      2.5981
+    ],
+    "E": [
+      1.0,
+      1.7321
+    ],
+    "M": [
+      5.2,
+      0.0
+    ],
+    "H": [
+      1.5,
+      0.866
+    ],
+    "G": [
+      0.75,
+      2.1651
+    ]
+  },
+  "base_segments": [
+    [
+      "A",
+      "B"
+    ],
+    [
+      "B",
+      "M"
+    ],
+    [
+      "A",
+      "C"
+    ],
+    [
+      "C",
+      "D"
+    ],
+    [
+      "D",
+      "A"
+    ],
+    [
+      "B",
+      "D"
+    ]
+  ],
+  "right_angles": [
+    {
+      "v": "B",
+      "a": "A",
+      "b": "M",
+      "in_question": true
+    },
+    {
+      "v": "H",
+      "a": "B",
+      "b": "A",
+      "layer": "aux_perp"
+    },
+    {
+      "v": "G",
+      "a": "D",
+      "b": "C",
+      "layer": "aux_perp"
+    }
+  ],
+  "aux_segments": [
+    {
+      "a": "B",
+      "b": "H",
+      "layer": "aux_perp"
+    },
+    {
+      "a": "D",
+      "b": "G",
+      "layer": "aux_perp"
+    }
+  ],
+  "labels": {
+    "A": {
+      "preferred_deg": -120
+    },
+    "B": {
+      "preferred_deg": 135
+    },
+    "C": {
+      "preferred_deg": 90
+    },
+    "D": {
+      "preferred_deg": -60
+    },
+    "E": {
+      "preferred_deg": 160
+    },
+    "M": {
+      "preferred_deg": 90
+    },
+    "H": {
+      "layer": "aux_perp",
+      "preferred_deg": 20
+    },
+    "G": {
+      "layer": "aux_perp",
+      "preferred_deg": -150
+    }
+  },
+  "angle_arcs": [
+    {
+      "v": "A",
+      "a": "B",
+      "b": "C",
+      "radius_pt": 9.5,
+      "label": "1"
+    },
+    {
+      "v": "A",
+      "a": "C",
+      "b": "D",
+      "radius_pt": 11.5,
+      "label": "2"
+    },
+    {
+      "v": "E",
+      "a": "B",
+      "b": "H",
+      "radius_pt": 7.0,
+      "label": "3",
+      "layer": "aux_ang"
+    },
+    {
+      "v": "E",
+      "a": "D",
+      "b": "G",
+      "radius_pt": 7.0,
+      "label": "4",
+      "layer": "aux_ang"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "source": "/Users/xionghaoran/Desktop/AMC10_2021春季A卷_逐题讲解/全卷教学优化版/制作工程",
+  "sources": {
+    "formula_layout.py": "2ea18fe9ef4a4853197fd2331207ed2c71150e19f9b4c5e218f38077d935728e",
+    "render_batch.py": "7d7a3784cb6de7573788f0693a30a203eda563606aba3dd7c8a57a7dbe0593c3",
+    "focus_render.py": "6abdd691cc51edfdc6f7d91aa057bf0c3b3d5fec8952ac81ecca1b6619110864",
+    "voice_batch.py": "324bbf523e501caaa97b42f35aa28a19aaa34b0d828aa06c729d8655dabbb22e",
+    "asr_check.py": "cb6049de564f1253ebe028adefcbd9d20b5c2505a01377c916ec0c36cda023bb"
+  },
+  "adaptation": {
+    "formula_layout.py": "原公式盒模型；只替换 glyphs 导入，解除试卷依赖",
+    "typography.py": "提取原字体、混排基线与文字测量函数",
+    "pipeline.py": "借鉴分段本人声线、实际语音时长、逐步画面和 ASR；改写为单题入口"
+  },
+  "unchanged_original": true
+}

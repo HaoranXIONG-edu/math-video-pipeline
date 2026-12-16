@@ -1,0 +1,129 @@
+{
+  "width_cm": 5.2,
+  "height_cm": 3.2,
+  "points": {
+    "A": [
+      0.6,
+      1.6
+    ],
+    "B": [
+      0.0,
+      0.0
+    ],
+    "C": [
+      2.4,
+      0.0
+    ],
+    "D": [
+      3.75,
+      2.0
+    ],
+    "O": [
+      1.5,
+      0.8
+    ],
+    "E": [
+      1.0593,
+      1.1917
+    ],
+    "F": [
+      2.161,
+      0.2124
+    ]
+  },
+  "base_segments": [
+    [
+      "A",
+      "B"
+    ],
+    [
+      "B",
+      "C"
+    ],
+    [
+      "C",
+      "D"
+    ],
+    [
+      "D",
+      "A"
+    ],
+    [
+      "A",
+      "C"
+    ],
+    [
+      "B",
+      "D"
+    ]
+  ],
+  "aux_segments": [
+    {
+      "a": "B",
+      "b": "E",
+      "layer": "aux_perp"
+    },
+    {
+      "a": "D",
+      "b": "F",
+      "layer": "aux_perp"
+    }
+  ],
+  "right_angles": [
+    {
+      "v": "E",
+      "a": "B",
+      "b": "A",
+      "layer": "aux_perp"
+    },
+    {
+      "v": "F",
+      "a": "D",
+      "b": "C",
+      "layer": "aux_perp"
+    }
+  ],
+  "labels": {
+    "A": {
+      "preferred_deg": -110
+    },
+    "B": {
+      "preferred_deg": 145
+    },
+    "C": {
+      "preferred_deg": 55
+    },
+    "D": {
+      "preferred_deg": -25
+    },
+    "O": {
+      "preferred_deg": -45
+    },
+    "E": {
+      "layer": "aux_perp",
+      "preferred_deg": -55
+    },
+    "F": {
+      "layer": "aux_perp",
+      "preferred_deg": 135
+    }
+  },
+  "angle_arcs": [
+    {
+      "v": "O",
+      "a": "E",
+      "b": "B",
+      "radius_pt": 7.5,
+      "label": "1",
+      "layer": "aux_ang"
+    },
+    {
+      "v": "O",
+      "a": "F",
+      "b": "D",
+      "radius_pt": 7.5,
+      "label": "2",
+      "layer": "aux_ang"
+    }
+  ]
+}

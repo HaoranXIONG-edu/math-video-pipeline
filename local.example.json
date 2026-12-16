@@ -1,0 +1,6 @@
+{
+  "reference_audio": "private/voice_ref.wav",
+  "reference_text": "private/voice_ref.txt",
+  "ffmpeg": "ffmpeg",
+  "temperature": 0.5
+}
